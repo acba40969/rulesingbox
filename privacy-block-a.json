@@ -2,7 +2,7 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
+      "domain_suffix": [
         "feedbackws.fe.apple-dns.cn",
         "securemetrics.apple.com.cn",
         "feedbackws.icloud.com.cn",
